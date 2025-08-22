@@ -1,0 +1,22 @@
+{
+  "todos": [
+    {
+      "id": "1",
+      "title": "Learn React Native CLI",
+      "completed": false,
+      "createdAt": "2024-01-01T10:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "title": "Learn expo",
+      "completed": false,
+      "createdAt": "2024-01-10T10:00:00.000Z"
+    },
+    {
+      "id": "3",
+      "title": "Learn Python",
+      "completed": true,
+      "createdAt": "2024-12-11T10:00:00.000Z"
+    }
+  ]
+}
